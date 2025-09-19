@@ -1,4 +1,4 @@
-from math import * # It allow us to use different math function to use
+from math import ceil, floor, sqrt # It allow us to use different math function to use
 
 
 print(-2.0898)
